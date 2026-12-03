@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verônica Bordados & Presentes | Ateliê em Mauá</title>
+
+    <!-- Fontes editoriais -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== BARRA SUPERIOR DE AVISO ==================== -->
+    <div class="top-bar">
+        ATELIÊ EM MAUÁ • RETIRADA NO LOCAL OU ENTREGA • PEÇAS ÚNICAS E SOB ENCOMENDA
+    </div>
+
+    <!-- ==================== CABEÇALHO TRANSPARENTE ==================== -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#inicio" class="logo">
+                VERÔNICA <span>BORDADOS & PRESENTES</span>
+            </a>
+
+            <button class="menu-btn" id="menu-btn">☰</button>
+
+            <nav class="nav" id="nav-menu">
+                <a href="#categorias">Categorias</a>
+                <a href="#vitrine">Destaques</a>
+                <a href="#diferenciais">Como Funciona</a>
+                <a href="#avaliacoes">Avaliações</a>
+                <a href="#contato">Localização</a>
+                <a href="https://wa.me/5511970757072?text=Olá%20Verônica!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20orçamento." target="_blank" class="nav-cta">
+                    ORÇAMENTO WHATSAPP
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== BANNER PRINCIPAL ==================== -->
+    <section id="inicio" class="hero">
+        <img src="img/banner-topo.png" alt="Verônica Bordados e Presentes" class="hero-bg">
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+            <div class="hero-texto">
+                <p class="hero-sub">EXCLUSIVIDADE & CAPRICHO EM CADA PONTO</p>
+                <h1>TRANSFORME QUALQUER PEÇA EM UMA OBRA DE ARTE</h1>
+                <p class="hero-desc">
+                    Bordados computadorizados, pijamas ultrasoft para toda a família, jalecos profissionais e enxovais feitos sob medida em Mauá.
+                </p>
+                <a href="https://wa.me/5511970757072?text=Olá%20Verônica!%20Gostaria%20de%20fazer%20um%20orçamento." target="_blank" class="btn-dark">
+                    FAZER ENCOMENDA AGORA
+                </a>
+            </div>
+
+            <div class="hero-mini-cards">
+                <div class="mini-card">
+                    <img src="img/cat-pijamas.png" alt="Pijamas Ultrasoft">
+                    <div>
+                        <h4>Pijamas Ultrasoft</h4>
+                        <p>Adulto, Infantil & Família</p>
+                        <a href="#vitrine" onclick="filtrarVitrine('pijamas')">VER MODELOS →</a>
+                    </div>
+                </div>
+                <div class="mini-card">
+                    <img src="img/cat-jalecos.png" alt="Bordados Personalizados">
+                    <div>
+                        <h4>Bordados Sob Medida</h4>
+                        <p>Traga sua peça ou tecido</p>
+                        <a href="#vitrine" onclick="filtrarVitrine('jalecos')">SAIBA MAIS →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GRADE DE CATEGORIAS ==================== -->
+    <section id="categorias" class="section container">
+        <div class="bento-grid">
+            <div class="bento-left">
+                <div class="bento-item" onclick="pedirOrcamento('Uniformes Escolares e Corporativos')">
+                    <img src="img/cat-uniformes.png" alt="Uniformes">
+                    <div class="bento-caption">
+                        <span>EMPRESAS & ESCOLAS</span>
+                        <h3>UNIFORMES PERSONALIZADOS</h3>
+                    </div>
+                </div>
+                <div class="bento-item" onclick="pedirOrcamento('Jalecos e Aventais Bordados')">
+                    <img src="img/cat-jalecos.png" alt="Jalecos">
+                    <div class="bento-caption">
+                        <span>SAÚDE & ESTÉTICA</span>
+                        <h3>JALECOS & AVENTAIS</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bento-right">
+                <div class="bento-item bento-tall" onclick="pedirOrcamento('Pijamas Ultrasoft Família')">
+                    <img src="img/cat-pijamas.png" alt="Pijamas Ultrasoft">
+                    <div class="bento-caption">
+                        <span>CONFORTO QUE ABRAÇA</span>
+                        <h3>PIJAMAS ULTRASOFT & FAMÍLIA</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VITRINE COM BOTÕES INTERATIVOS ==================== -->
+    <section id="vitrine" class="section container">
+        <div class="titulo-secao">
+            <h2>NOSSAS ESPECIALIDADES</h2>
+            <p>Selecione uma categoria abaixo para ver mais fotos e modelos ou peça seu orçamento</p>
+        </div>
+
+        <!-- Botões de Filtro -->
+        <div class="filtros">
+            <button type="button" class="filtro-btn active" onclick="filtrarVitrine('todos', this)">TODOS</button>
+            <button type="button" class="filtro-btn" onclick="filtrarVitrine('pijamas', this)">PIJAMAS</button>
+            <button type="button" class="filtro-btn" onclick="filtrarVitrine('jalecos', this)">JALECOS</button>
+            <button type="button" class="filtro-btn" onclick="filtrarVitrine('uniformes', this)">UNIFORMES</button>
+            <button type="button" class="filtro-btn" onclick="filtrarVitrine('presentes', this)">ENXOVAL & PRESENTES</button>
+        </div>
+
+        <div class="vitrine-grid">
+
+            <!-- ========== GRUPO 1: PIJAMAS ========== -->
+            <div class="produto-card destaque-geral" data-category="pijamas">
+                <div class="produto-img">
+                    <img src="img/prod-pijama1.png" alt="Conjunto Pijama Família">
+                </div>
+                <span class="produto-cat">PIJAMAS ULTRASOFT</span>
+                <h3>Conjunto Pijama Família / Infantil</h3>
+                <p class="produto-detalhe">Toque macio e quentinho • Modelos Tal Mãe, Tal Filha</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Pijama Ultrasoft Família/Infantil')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <div class="produto-card escondido" data-category="pijamas">
+                <div class="produto-img">
+                    <img src="img/prod-pijama2.png" alt="Pijama Adulto Inverno">
+                </div>
+                <span class="produto-cat">PIJAMAS ULTRASOFT</span>
+                <h3>Pijama Adulto Masculino & Feminino</h3>
+                <p class="produto-detalhe">Modelagem confortável com calça e blusa manga longa</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Pijama Ultrasoft Adulto')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <div class="produto-card escondido" data-category="pijamas">
+                <div class="produto-img">
+                    <img src="img/prod-pijama3.png" alt="Pijamas Temáticos">
+                </div>
+                <span class="produto-cat">PIJAMAS ULTRASOFT</span>
+                <h3>Pijamas Temáticos & Estampados</h3>
+                <p class="produto-detalhe">Diversas estampas divertidas sob encomenda</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Pijama Ultrasoft Estampado')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <div class="produto-card escondido" data-category="pijamas">
+                <div class="produto-img">
+                    <img src="img/prod-pijama4.png" alt="Kit Pijama Inverno">
+                </div>
+                <span class="produto-cat">PIJAMAS ULTRASOFT</span>
+                <h3>Conjuntos Coordenados para Casal</h3>
+                <p class="produto-detalhe">Conforto térmico com acabamento impecável</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Conjunto Pijama Casal')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <!-- ========== GRUPO 2: JALECOS ========== -->
+            <div class="produto-card destaque-geral" data-category="jalecos">
+                <div class="produto-img">
+                    <img src="img/prod-jaleco1.png" alt="Jaleco Bordado">
+                </div>
+                <span class="produto-cat">PROFISSIONAIS</span>
+                <h3>Jaleco Bordado Nome e Profissão</h3>
+                <p class="produto-detalhe">Psicologia, Saúde, Estética, Farmácia e mais</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Jaleco Bordado Nome e Profissão')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <div class="produto-card escondido" data-category="jalecos">
+                <div class="produto-img">
+                    <img src="img/prod-jaleco2.png" alt="Jaleco Universitário">
+                </div>
+                <span class="produto-cat">PROFISSIONAIS</span>
+                <h3>Bordado de Brasão Universitário</h3>
+                <p class="produto-detalhe">Alta precisão no bolso e manga com logo da faculdade</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Bordado de Brasão Universitário')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <div class="produto-card escondido" data-category="jalecos">
+                <div class="produto-img">
+                    <img src="img/prod-jaleco3.png" alt="Avental Personalizado">
+                </div>
+                <span class="produto-cat">PROFISSIONAIS</span>
+                <h3>Aventais Bordados para Estética & Salão</h3>
+                <p class="produto-detalhe">Traga seu avental ou encomende com a sua marca</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Avental Bordado Personalizado')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <div class="produto-card escondido" data-category="jalecos">
+                <div class="produto-img">
+                    <img src="img/prod-jaleco4.png" alt="Dólmã e Avental Gastronomia">
+                </div>
+                <span class="produto-cat">PROFISSIONAIS</span>
+                <h3>Dólmãs e Aventais Gastronômicos</h3>
+                <p class="produto-detalhe">Bordado resistente a lavagens para chefs e confeiteiros</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Dólmã / Avental Gastronomia')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <!-- ========== GRUPO 3: UNIFORMES ========== -->
+            <div class="produto-card destaque-geral" data-category="uniformes">
+                <div class="produto-img">
+                    <img src="img/prod-uniforme1.png" alt="Uniformes Escolares e Empresas">
+                </div>
+                <span class="produto-cat">UNIFORMES</span>
+                <h3>Uniformes Escolares e Logotipos</h3>
+                <p class="produto-detalhe">Camisetas, blusões canguru e bermudas</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Uniformes Escolares e Logotipos')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <div class="produto-card escondido" data-category="uniformes">
+                <div class="produto-img">
+                    <img src="img/prod-uniforme2.png" alt="Camisa Polo Corporativa">
+                </div>
+                <span class="produto-cat">UNIFORMES</span>
+                <h3>Camisas Polo com Logotipo de Empresa</h3>
+                <p class="produto-detalhe">Acabamento profissional para equipes e comércios</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Camisas Polo Corporativas')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <div class="produto-card escondido" data-category="uniformes">
+                <div class="produto-img">
+                    <img src="img/prod-uniforme3.png" alt="Short Saia e Conjuntos">
+                </div>
+                <span class="produto-cat">UNIFORMES</span>
+                <h3>Short-Saia, Calças e Bermudas Escolares</h3>
+                <p class="produto-detalhe">Conforto e durabilidade para o dia a dia escolar</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Peças Escolares Sob Medida')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <div class="produto-card escondido" data-category="uniformes">
+                <div class="produto-img">
+                    <img src="img/prod-uniforme4.png" alt="Blusão Canguru Escolar">
+                </div>
+                <span class="produto-cat">UNIFORMES</span>
+                <h3>Blusões Canguru e Moletons Bordados</h3>
+                <p class="produto-detalhe">Ideal para escolas, turmas de formatura e empresas</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Blusões Canguru Bordados')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <!-- ========== GRUPO 4: ENXOVAL & PRESENTES ========== -->
+            <div class="produto-card destaque-geral" data-category="presentes">
+                <div class="produto-img">
+                    <img src="img/prod-enxoval1.png" alt="Enxoval e Presentes">
+                </div>
+                <span class="produto-cat">ENXOVAL & PRESENTES</span>
+                <h3>Toalhas, Caderneta de Vacina e Kits</h3>
+                <p class="produto-detalhe">Feito sob medida ou no seu tecido</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Toalhas, Caderneta de Vacina e Kits')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <div class="produto-card escondido" data-category="presentes">
+                <div class="produto-img">
+                    <img src="img/prod-enxoval2.png" alt="Toalhas de Banho e Rosto">
+                </div>
+                <span class="produto-cat">ENXOVAL & PRESENTES</span>
+                <h3>Jogo de Toalhas de Banho Bordadas</h3>
+                <p class="produto-detalhe">Presente inesquecível com monogramas e brasões</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Jogo de Toalhas Bordadas')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <div class="produto-card escondido" data-category="presentes">
+                <div class="produto-img">
+                    <img src="img/prod-enxoval3.png" alt="Fraldas e Maternidade">
+                </div>
+                <span class="produto-cat">ENXOVAL & PRESENTES</span>
+                <h3>Fraldas de Boca, Cueiros e Saquinhos</h3>
+                <p class="produto-detalhe">Enxoval completo personalizado com o tema do bebê</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Enxoval Maternidade Personalizado')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+            <div class="produto-card escondido" data-category="presentes">
+                <div class="produto-img">
+                    <img src="img/prod-enxoval4.png" alt="Necessaires Personalizadas">
+                </div>
+                <span class="produto-cat">ENXOVAL & PRESENTES</span>
+                <h3>Necessaires e Lembrancinhas Exclusivas</h3>
+                <p class="produto-detalhe">Peças avulsas ou kits para presentear quem você ama</p>
+                <button type="button" class="btn-outline-dark" onclick="pedirOrcamento('Necessaires e Lembrancinhas')">
+                    ORÇAR NO WHATSAPP
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== FAIXA DE DIFERENCIAIS ==================== -->
+    <section id="diferenciais" class="faixa-diferenciais">
+        <div class="container diferenciais-grid">
+            <div class="dif-item">
+                <div class="dif-icon">🧵</div>
+                <div>
+                    <h4>TRAGA SEU TECIDO OU PEÇA</h4>
+                    <p>Você pode trazer sua própria peça ou tecido para bordarmos e confeccionarmos com exclusividade.</p>
+                </div>
+            </div>
+
+            <div class="dif-item">
+                <div class="dif-icon">✨</div>
+                <div>
+                    <h4>SEM PEDIDO MÍNIMO</h4>
+                    <p>Atendemos desde uma única peça personalizada para presente até grandes pedidos para empresas.</p>
+                </div>
+            </div>
+
+            <div class="dif-item">
+                <div class="dif-icon">📦</div>
+                <div>
+                    <h4>RETIRADA OU ENTREGA</h4>
+                    <p>Retire diretamente no nosso ateliê em Mauá ou receba sua encomenda no conforto de casa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DESTAQUE DO ATELIÊ ==================== -->
+    <section class="section container">
+        <div class="banner-atelie">
+            <img src="img/atelier-destaque.png" alt="Ateliê Verônica Bordados">
+            <div class="banner-atelie-texto">
+                <span>PRODUZIDO COM AMOR E CARINHO</span>
+                <h2>Mais do que bordados, lembranças que aquecem o coração.</h2>
+                <a href="https://wa.me/5511970757072?text=Olá%20Verônica!%20Quero%20conversar%20sobre%20uma%20encomenda%20personalizada." target="_blank" class="btn-dark">
+                    CONVERSAR COM A VERÔNICA
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== AVALIAÇÕES REAIS DO GOOGLE ==================== -->
+    <section id="avaliacoes" class="secao-avaliacoes">
+        <div class="container">
+            <div class="titulo-secao claro">
+                <h2>AVALIAÇÕES DE CLIENTES</h2>
+                <p>Nota 4,3 ★ no Google • Atendimento reconhecido pelo capricho</p>
+            </div>
+
+            <div class="avaliacoes-grid">
+                <div class="aval-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Lindos bordados, eu tenho o prazer em ser amigo da Verônica que faz lindos bordados."</p>
+                    <span>DAVI ALMEIDA • LOCAL GUIDE GOOGLE</span>
+                </div>
+
+                <div class="aval-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Tudo feito com muito capricho."</p>
+                    <span>VIVIANE GOMES • LOCAL GUIDE GOOGLE</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RODAPÉ ESCURO COM MAPA E ENDEREÇO ==================== -->
+    <footer id="contato" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3 class="footer-logo">VERÔNICA BORDADOS</h3>
+                <p>Transformando tecidos em peças únicas e inesquecíveis em Mauá e região.</p>
+                <div class="social-links">
+                    <a href="https://wa.me/5511970757072" target="_blank">WhatsApp</a>
+                    <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                    <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>LOCALIZAÇÃO & HORÁRIO</h4>
+                <p>R. São Clemente, 384<br>Vila Nossa Sra. das Vitórias<br>Mauá - SP, CEP 09360-190</p>
+                <p class="horario">Segunda a Sexta • Fecha às 18:00</p>
+                <p class="tel">WhatsApp: (11) 97075-7072</p>
+            </div>
+
+            <div class="footer-col footer-mapa">
+                <iframe 
+                    src="https://maps.google.com/maps?q=R.%20S%C3%A3o%20Clemente,%20384%20-%20Vila%20Nossa%20Sra.%20das%20Vitorias,%20Mau%C3%A1%20-%20SP&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                    width="100%" 
+                    height="180" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                © <span id="ano"></span> Verônica Bordados & Presentes. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante do WhatsApp -->
+    <a href="https://wa.me/5511970757072?text=Olá%20Verônica!%20Vim%20pelo%20site." target="_blank" class="whats-float" title="Chamar no WhatsApp">
+        WhatsApp
+    </a>
+
+    <!-- ==================== SCRIPT EMBUTIDO ==================== -->
+    <script>
+        function filtrarVitrine(categoria, botaoClicado) {
+            const botoes = document.querySelectorAll('.filtro-btn');
+            botoes.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('onclick').includes(`'${categoria}'`)) {
+                    btn.classList.add('active');
+                }
+            });
+            if (botaoClicado) {
+                botaoClicado.classList.add('active');
+            }
+
+            const cards = document.querySelectorAll('.produto-card');
+            cards.forEach(card => {
+                if (categoria === 'todos') {
+                    if (card.classList.contains('destaque-geral')) {
+                        card.classList.remove('escondido');
+                    } else {
+                        card.classList.add('escondido');
+                    }
+                } else {
+                    if (card.getAttribute('data-category') === categoria) {
+                        card.classList.remove('escondido');
+                    } else {
+                        card.classList.add('escondido');
+                    }
+                }
+            });
+        }
+
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 40) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        const menuBtn = document.getElementById('menu-btn');
+        const navMenu = document.getElementById('nav-menu');
+        menuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('aberto');
+        });
+        document.querySelectorAll('.nav a').forEach(link => {
+            link.addEventListener('click', () => navMenu.classList.remove('aberto'));
+        });
+
+        document.getElementById('ano').textContent = new Date().getFullYear();
+
+        function pedirOrcamento(item) {
+            const numero = '5511970757072';
+            const texto = `Olá Verônica! Vim pelo site e gostaria de fazer um orçamento para: ${item}.`;
+            window.open(`https://wa.me/${numero}?text=${encodeURIComponent(texto)}`, '_blank');
+        }
+    </script>
+</body>
+</html>
